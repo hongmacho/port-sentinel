@@ -1,0 +1,39 @@
+{
+  "name": "port-sentinel",
+  "version": "1.0.0",
+  "description": "CLI tool to detect and manage port conflicts — readable output, instant kill, real-time watch",
+  "main": "dist/index.js",
+  "bin": {
+    "ps": "dist/index.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "dev": "ts-node src/index.ts",
+    "start": "node dist/index.js",
+    "test": "jest",
+    "test:coverage": "jest --coverage",
+    "lint": "eslint src --ext .ts",
+    "typecheck": "tsc --noEmit"
+  },
+  "keywords": [
+    "port",
+    "cli",
+    "developer-tools",
+    "network"
+  ],
+  "author": "hongpaul",
+  "license": "MIT",
+  "dependencies": {
+    "chalk": "^4.1.2",
+    "cli-table3": "^0.6.3",
+    "commander": "^12.1.0"
+  },
+  "devDependencies": {
+    "@types/jest": "^29.5.12",
+    "@types/node": "^24.0.0",
+    "eslint": "^9.0.0",
+    "jest": "^29.7.0",
+    "ts-jest": "^29.2.0",
+    "typescript": "^5.5.0"
+  }
+}

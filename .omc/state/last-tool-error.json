@@ -1,0 +1,7 @@
+{
+  "tool_name": "Bash",
+  "tool_input_preview": "{\"command\":\"npm run test:coverage 2>&1\",\"description\":\"Run coverage after adding commands test\"}",
+  "error": "Exit code 1\n\n> port-sentinel@1.0.0 test:coverage\n> jest --coverage\n\nPASS src/__tests__/port-detector.test.ts\nPASS src/__tests__/process-killer.test.ts\nPASS src/__tests__/formatter.test.ts\nPASS src/__tests__/db.test.ts\nPASS src/__tests__/alias-manager.test.ts\nPASS src/__tests__/commands.test.ts\n--------------------|---------|----------|---------|---------|----------------------\nFile                | % Stmts | % Branch | % Funcs | % Lines | Uncovered Line #s    \n--------------------|---------|----...",
+  "timestamp": "2026-06-03T11:25:57.916Z",
+  "retry_count": 6
+}
